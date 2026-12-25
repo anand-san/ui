@@ -10,12 +10,12 @@ web
 
 Two audiences, confirmed 2026-11-11:
 
-- **Builders.** Anand, and the AI coding agents working in his repos, who build new apps on san-ui and need one set of tokens, rules and components so every app stays consistent without redesigning the basics each time.
+- **Builders.** The maintainer, and the AI coding agents working in the same repos, who build new apps on san-ui and need one set of tokens, rules and components so every app stays consistent without redesigning the basics each time.
 - **The people using those apps.** Three kinds of apps are planned, all in scope: tools and dashboards used at a desk with a mouse and keyboard, consumer apps used on phones by touch, and marketing and content sites read on any screen.
 
 ## Product Purpose
 
-san-ui is the shared base for every app Anand builds: neutral surfaces, feedback colors, type, spacing, motion and about 30 React components, with each app's brand applied on top as a theme. Success means a new app gets a finished, accessible, consistent interface on day one and spends its design effort on its own domain.
+san-ui is the shared base for every app the maintainer builds: neutral surfaces, feedback colors, type, spacing, motion and about 30 React components, with each app's brand applied on top as a theme. Success means a new app gets a finished, accessible, consistent interface on day one and spends its design effort on its own domain.
 
 ## Positioning
 
